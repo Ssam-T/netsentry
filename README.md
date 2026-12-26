@@ -41,7 +41,7 @@ Each detector is an independent class with a `process(packet)` method that keeps
 Live capture on Windows requires [Npcap](https://npcap.com/#download).
 
 ```bash
-git clone https://github.com/<your-username>/netsentry.git
+git clone https://github.com/Ssam-T/netsentry.git
 cd netsentry
 python -m venv .venv
 ```
